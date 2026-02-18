@@ -30,12 +30,11 @@ const TRACKER_CONFIG = Object.freeze({
       url: 'https://cyn.lpro-pm3.com/mem/access',
       name: 'AI自動化マーケティング革命 - フッター',
       campaign: 'utage-lp-footer'
+    },
+    'lp': {
+      url: 'https://utage-system.com/page/yPrik5QKzPu9',
+      name: 'AI自動化マーケティング革命 - LP',
+      campaign: 'utage-lp'
     }
-    // 新しいリンクをここに追加:
-    // 'link-id': {
-    //   url: 'https://destination.com',
-    //   name: '表示名',
-    //   campaign: 'キャンペーン名'
-    // }
   })
 });
