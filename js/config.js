@@ -4,7 +4,7 @@
  */
 const TRACKER_CONFIG = Object.freeze({
   // Google Apps Script Web App URL（デプロイ後に設定）
-  GAS_URL: 'YOUR_GAS_WEB_APP_URL_HERE',
+  GAS_URL: 'https://script.google.com/macros/s/AKfycbzUR6l6-COYVASpJKaYWsN8waa6i1yXdDxg3jRPBQ7VoEMdI44JZlkgl85XaFMgzjWl/exec',
 
   // リダイレクト遅延（ミリ秒）- トラッキング送信の猶予
   REDIRECT_DELAY_MS: 300,
